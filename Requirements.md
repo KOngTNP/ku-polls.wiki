@@ -1,5 +1,5 @@
 1. Users can create the new polls.
-2. Users who create the polls can edit or enable it.
+2. Users who create the polls can edit or disable it.
 3. Users who create the polls can know the results.
 4. Users can vote the polls.
 5. Users can view a list of polls.
